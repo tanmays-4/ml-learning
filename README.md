@@ -6,16 +6,16 @@ Master plan: [ROADMAP.md](ROADMAP.md)
 ## 📊 Progress
 
 <!-- STATS:START -->
-`░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░` **0%**
+`█░░░░░░░░░░░░░░░░░░░░░░░░░░░░░` **2%**
 
 | | |
 |---|---|
-| ✅ Units completed | **0 / 153** |
-| 🔥 Current streak | **0 days** |
-| 🏆 Longest streak | **0 days** |
-| 📅 Total check-ins | **0** |
+| ✅ Units completed | **3 / 153** |
+| 🔥 Current streak | **1 day** |
+| 🏆 Longest streak | **1 day** |
+| 📅 Total check-ins | **1** |
 
-**Last 28 days:** ⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜
+**Last 28 days:** ⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜🟩
 <!-- STATS:END -->
 
 ## ✅ Daily Check-in (30 seconds)
